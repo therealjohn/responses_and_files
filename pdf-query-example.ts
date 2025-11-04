@@ -27,7 +27,7 @@ async function queryPdfDocument() {
   // Query the PDF
   const response = await client.responses.create({
     model: 'gpt-4o',
-    input: 'What are the main topics covered in this document? Describe any images in the document including the exact text within them, if any.',
+    input: 'What are the main topics covered in this document?',
     tools: [{ type: 'file_search', vector_store_ids: [vectorStore.id] }],
   });
 
@@ -37,6 +37,14 @@ async function queryPdfDocument() {
       for (const content of output.content) {
         if (content.type === 'output_text') {
           console.log(content.text);
+          
+          // Log annotations
+          if (content.annotations && content.annotations.length > 0) {
+            console.log('\n--- File Citations ---');
+            content.annotations.forEach((annotation, index) => {
+              console.log(`[${index + 1}]`, JSON.stringify(annotation, null, 2));
+            });
+          }
         }
       }
     }

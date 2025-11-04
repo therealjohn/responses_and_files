@@ -10,6 +10,56 @@ This example demonstrates how to use the OpenAI Responses API with the **file_se
 - Get responses with file citations and search results
 - Semantic search across document contents
 
+## Example run
+
+```bash
+The document primarily covers the following topics:
+
+1. **Deep Research Overview**: Introduction to OpenAI's deep research capability, its purpose, and how it automates complex multi-step research tasks online.
+
+2. **Sorption Models**: Detailed discussion of gas sorption in glassy polymers, focusing on the dual-mode sorption model for both pure and mixed gases, including challenges in modeling predictions.
+
+3. **Model Limitations and Challenges**: Limitations of the dual-mode sorption model, including parameter sensitivity, prediction issues, and how it handles competitive sorption in mixtures.
+
+4. **Technological Features and Applications**: Description of the technological capabilities of deep research, such as its ability to synthesize information and provide detailed reports.
+
+5. **Challenges and Improvements in AI Research**: The document also addresses challenges in AI research, including the potential for hallucinations and the importance of improving confidence calibration.  
+
+These sections collectively provide a comprehensive examination of both the practical applications of deep research technology and the scientific exploration of gas sorption models.
+
+--- File Citations ---
+[1] {
+  "type": "file_citation",
+  "file_id": "file-1icJLUkzaGuTKv9GTx3Wo9",
+  "filename": "deep_research_blog.pdf",
+  "index": 209
+}
+[2] {
+  "type": "file_citation",
+  "file_id": "file-1icJLUkzaGuTKv9GTx3Wo9",
+  "filename": "deep_research_blog.pdf",
+  "index": 408
+}
+[3] {
+  "type": "file_citation",
+  "file_id": "file-1icJLUkzaGuTKv9GTx3Wo9",
+  "filename": "deep_research_blog.pdf",
+  "index": 600
+}
+[4] {
+  "type": "file_citation",
+  "file_id": "file-1icJLUkzaGuTKv9GTx3Wo9",
+  "filename": "deep_research_blog.pdf",
+  "index": 789
+}
+[5] {
+  "type": "file_citation",
+  "file_id": "file-1icJLUkzaGuTKv9GTx3Wo9",
+  "filename": "deep_research_blog.pdf",
+  "index": 995
+}
+```
+
 ## Prerequisites
 
 - Node.js 18+ installed
