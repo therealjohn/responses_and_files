@@ -1,0 +1,28 @@
+{
+  "name": "openai-pdf-query-example",
+  "version": "1.0.0",
+  "description": "Example of using OpenAI Responses API to query PDF documents",
+  "type": "module",
+  "main": "pdf-query-example.ts",
+  "scripts": {
+    "start": "tsx pdf-query-example.ts",
+    "dev": "tsx watch pdf-query-example.ts"
+  },
+  "keywords": [
+    "openai",
+    "pdf",
+    "gpt-4o",
+    "responses-api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.104.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
